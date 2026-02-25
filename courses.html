@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teen Investing Lab - Courses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="logo">Teen Investing Lab</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Placement</a></li>
+          <li><a href="levels.html">My Path</a></li>
+          <li><a href="courses.html" aria-current="page">Courses</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container progress-shell">
+      <div class="progress-row"><strong>Course Progress</strong><span id="progress-percent">0%</span></div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+      <p id="progress-caption" class="progress-caption">0 of 7 modules complete.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card hero">
+      <p class="eyebrow">Module Hub</p>
+      <h2>One Topic Per Page</h2>
+      <p>Each module has a reading page, scenario interaction, and a 90% quiz gate before completion.</p>
+      <a id="next-step-link" data-next-step-link class="button" href="levels.html">Continue Next Required Module</a>
+    </section>
+
+    <section id="simulator-settings" class="card">
+      <p class="eyebrow">Simulator Link</p>
+      <h3>Connect Your Investing Simulator</h3>
+      <p>Paste the simulator URL or relative path so course completion can launch practice mode.</p>
+      <label for="simulator-url-input">Simulator URL or path</label>
+      <input id="simulator-url-input" type="text" placeholder="Example: ../PaperPulse/index.html or https://..." />
+      <div class="button-row">
+        <button id="simulator-url-save" class="button" type="button">Save Simulator Link</button>
+        <a data-simulator-link class="button button-light" href="#">Open Simulator</a>
+      </div>
+      <p id="simulator-url-status" class="status"></p>
+    </section>
+
+    <section id="course-hub" class="grid-3">
+      <article class="card" data-hub-module="stock-basics"><h3>Stock Basics</h3><p class="status badge">Pending</p><a class="button button-light" href="course-stock-basics.html">Open</a></article>
+      <article class="card" data-hub-module="risk-return"><h3>Risk vs Reward</h3><p class="status badge">Pending</p><a class="button button-light" href="course-risk-return.html">Open</a></article>
+      <article class="card" data-hub-module="pe"><h3>P/E Ratio</h3><p class="status badge">Pending</p><a class="button button-light" href="course-pe.html">Open</a></article>
+      <article class="card" data-hub-module="roe"><h3>ROE</h3><p class="status badge">Pending</p><a class="button button-light" href="course-roe.html">Open</a></article>
+      <article class="card" data-hub-module="revenue-growth"><h3>Revenue Growth</h3><p class="status badge">Pending</p><a class="button button-light" href="course-revenue-growth.html">Open</a></article>
+      <article class="card" data-hub-module="free-cash-flow"><h3>Free Cash Flow</h3><p class="status badge">Pending</p><a class="button button-light" href="course-free-cash-flow.html">Open</a></article>
+      <article class="card" data-hub-module="dcf"><h3>DCF</h3><p class="status badge">Pending</p><a class="button button-light" href="course-dcf.html">Open</a></article>
+    </section>
+
+    <section id="course-complete-card" class="card hidden">
+      <p class="eyebrow">All Modules Done</p>
+      <h3>Launch Simulator Practice</h3>
+      <p>You finished the full path. Move into paper trading and apply what you learned.</p>
+      <a data-simulator-link class="button" href="#">Start Practice In Simulator</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>Locked-by-path modules unlock automatically as you complete your next step.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

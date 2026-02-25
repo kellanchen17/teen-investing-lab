@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teen Investing Lab - Placement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="logo">Teen Investing Lab</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Placement</a></li>
+          <li><a href="levels.html">My Path</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container progress-shell">
+      <div class="progress-row"><strong>Course Progress</strong><span id="progress-percent">0%</span></div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+      <p id="progress-caption" class="progress-caption">0 of 7 modules complete.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card hero">
+      <p class="eyebrow">Real Placement Quiz</p>
+      <h2>Start With Questions, Not Self-Guessing</h2>
+      <p>
+        This sets your branch path. Score 75%+ on a topic and it may be skipped. Otherwise it goes into your required order.
+      </p>
+    </section>
+
+    <form id="placement-quiz" class="card">
+      <h3>Placement Check</h3>
+
+      <fieldset>
+        <legend>Stock Basics 1: Buying stock means...</legend>
+        <label><input type="radio" name="sb1" data-module="stock-basics" data-correct="true" required /> Owning part of a company</label>
+        <label><input type="radio" name="sb1" data-module="stock-basics" data-correct="false" /> Lending money like a bond</label>
+        <label><input type="radio" name="sb1" data-module="stock-basics" data-correct="false" /> Buying a product only</label>
+      </fieldset>
+      <fieldset>
+        <legend>Stock Basics 2: Diversification helps...</legend>
+        <label><input type="radio" name="sb2" data-module="stock-basics" data-correct="true" required /> Spread one-company risk</label>
+        <label><input type="radio" name="sb2" data-module="stock-basics" data-correct="false" /> Guarantee profits</label>
+        <label><input type="radio" name="sb2" data-module="stock-basics" data-correct="false" /> Remove all risk</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Risk 1: Higher expected return usually means...</legend>
+        <label><input type="radio" name="rr1" data-module="risk-return" data-correct="true" required /> Higher uncertainty</label>
+        <label><input type="radio" name="rr1" data-module="risk-return" data-correct="false" /> No chance of loss</label>
+        <label><input type="radio" name="rr1" data-module="risk-return" data-correct="false" /> Zero volatility</label>
+      </fieldset>
+      <fieldset>
+        <legend>Risk 2: Position sizing is useful because...</legend>
+        <label><input type="radio" name="rr2" data-module="risk-return" data-correct="true" required /> It limits damage from bad picks</label>
+        <label><input type="radio" name="rr2" data-module="risk-return" data-correct="false" /> It removes need for research</label>
+        <label><input type="radio" name="rr2" data-module="risk-return" data-correct="false" /> It predicts market moves</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>P/E 1: P/E compares price with...</legend>
+        <label><input type="radio" name="pe1" data-module="pe" data-correct="true" required /> Earnings per share</label>
+        <label><input type="radio" name="pe1" data-module="pe" data-correct="false" /> Debt only</label>
+        <label><input type="radio" name="pe1" data-module="pe" data-correct="false" /> Revenue only</label>
+      </fieldset>
+      <fieldset>
+        <legend>P/E 2: A high P/E can mean...</legend>
+        <label><input type="radio" name="pe2" data-module="pe" data-correct="true" required /> Growth expectations</label>
+        <label><input type="radio" name="pe2" data-module="pe" data-correct="false" /> Automatic scam</label>
+        <label><input type="radio" name="pe2" data-module="pe" data-correct="false" /> No investors</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>ROE 1: ROE is...</legend>
+        <label><input type="radio" name="roe1" data-module="roe" data-correct="true" required /> Net income / equity</label>
+        <label><input type="radio" name="roe1" data-module="roe" data-correct="false" /> Price / earnings</label>
+        <label><input type="radio" name="roe1" data-module="roe" data-correct="false" /> Revenue / debt</label>
+      </fieldset>
+      <fieldset>
+        <legend>ROE 2: Check debt with ROE because...</legend>
+        <label><input type="radio" name="roe2" data-module="roe" data-correct="true" required /> Debt can inflate ROE</label>
+        <label><input type="radio" name="roe2" data-module="roe" data-correct="false" /> Debt does not matter</label>
+        <label><input type="radio" name="roe2" data-module="roe" data-correct="false" /> ROE only applies to tech</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Revenue Growth 1: Revenue growth means...</legend>
+        <label><input type="radio" name="rg1" data-module="revenue-growth" data-correct="true" required /> Sales rising over time</label>
+        <label><input type="radio" name="rg1" data-module="revenue-growth" data-correct="false" /> Profit margin only</label>
+        <label><input type="radio" name="rg1" data-module="revenue-growth" data-correct="false" /> Cash balance only</label>
+      </fieldset>
+      <fieldset>
+        <legend>Revenue Growth 2: Fast growth is risky when...</legend>
+        <label><input type="radio" name="rg2" data-module="revenue-growth" data-correct="true" required /> Costs rise faster than sales</label>
+        <label><input type="radio" name="rg2" data-module="revenue-growth" data-correct="false" /> Margins improve</label>
+        <label><input type="radio" name="rg2" data-module="revenue-growth" data-correct="false" /> Cash flow improves</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>FCF 1: Free cash flow is roughly...</legend>
+        <label><input type="radio" name="fcf1" data-module="free-cash-flow" data-correct="true" required /> Operating cash flow minus capex</label>
+        <label><input type="radio" name="fcf1" data-module="free-cash-flow" data-correct="false" /> Revenue minus debt</label>
+        <label><input type="radio" name="fcf1" data-module="free-cash-flow" data-correct="false" /> Net income plus taxes</label>
+      </fieldset>
+      <fieldset>
+        <legend>FCF 2: Strong FCF helps companies...</legend>
+        <label><input type="radio" name="fcf2" data-module="free-cash-flow" data-correct="true" required /> Reinvest and reduce debt</label>
+        <label><input type="radio" name="fcf2" data-module="free-cash-flow" data-correct="false" /> Ignore competition</label>
+        <label><input type="radio" name="fcf2" data-module="free-cash-flow" data-correct="false" /> Skip budgeting</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>DCF 1: DCF estimates...</legend>
+        <label><input type="radio" name="dcf1" data-module="dcf" data-correct="true" required /> Present value of future cash flows</label>
+        <label><input type="radio" name="dcf1" data-module="dcf" data-correct="false" /> Yesterday's close price</label>
+        <label><input type="radio" name="dcf1" data-module="dcf" data-correct="false" /> Number of shares</label>
+      </fieldset>
+      <fieldset>
+        <legend>DCF 2: Higher discount rate usually...</legend>
+        <label><input type="radio" name="dcf2" data-module="dcf" data-correct="true" required /> Lowers valuation</label>
+        <label><input type="radio" name="dcf2" data-module="dcf" data-correct="false" /> Raises valuation</label>
+        <label><input type="radio" name="dcf2" data-module="dcf" data-correct="false" /> Has no effect</label>
+      </fieldset>
+
+      <button class="button" type="submit">Generate My Branch Path</button>
+      <p id="placement-result" class="result"></p>
+      <a id="start-path" class="button button-light hidden" href="levels.html">Go To My Path</a>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>Placement uses real questions per topic to branch your sequence.</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

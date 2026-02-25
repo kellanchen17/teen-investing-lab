@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course - Stock Basics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-module-page="stock-basics">
+  <header class="site-header"><div class="container nav-wrap"><h1 class="logo">Teen Investing Lab</h1><nav><ul class="nav-links"><li><a href="index.html">Placement</a></li><li><a href="levels.html">My Path</a></li><li><a href="courses.html">Courses</a></li><li><a href="glossary.html">Glossary</a></li></ul></nav></div><div class="container progress-shell"><div class="progress-row"><strong>Course Progress</strong><span id="progress-percent">0%</span></div><div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div><p id="progress-caption" class="progress-caption">0 of 7 modules complete.</p></div></header>
+  <main class="container">
+    <section class="card hero"><p class="eyebrow">Module 1</p><h2>Stock Basics</h2><p class="story">Dynasty fantasy football analogy: you draft for multiple good seasons, not one hype prospect with one viral clip.</p></section>
+    <section class="card">
+      <div class="step-top"><strong>Module Flow</strong><span id="step-label" class="step-chip">Step 1 of 5</span></div>
+
+      <section class="module-step" data-step="1">
+        <h3>Story Page</h3>
+        <p>You are the GM of a dynasty team. Everyone in your group chat screams for one flashy rookie because of a viral highlight reel. But you look deeper: consistency, injury risk, coaching fit, and long-term production. Investing works the same way.</p>
+        <p>Buying a stock means owning part of a company. If that company keeps producing stronger earnings and cash flow over years, your ownership can become more valuable. If it was just hype with weak fundamentals, the excitement can fade fast.</p>
+        <p>A strong portfolio is like a strong roster. You do not bet your entire season on one volatile player. You build a lineup of reliable performers across different roles and avoid one-point-of-failure risk.</p>
+        <div class="page-nav"><button id="reading-next" class="button" type="button">Continue To Story Check</button></div>
+      </section>
+
+      <section class="module-step hidden" data-step="2">
+        <h3>Story Check</h3>
+        <form class="reading-check-quiz">
+          <fieldset><legend>1. In the dynasty analogy, hype-only drafting is most like:</legend><label><input type="radio" name="r1" data-correct="true" required /> Buying stocks from hype without fundamentals</label><label><input type="radio" name="r1" /> Diversifying thoughtfully</label></fieldset>
+          <fieldset><legend>2. The "multi-season draft" idea matches which investing behavior?</legend><label><input type="radio" name="r2" data-correct="true" required /> Looking for durable long-term business quality</label><label><input type="radio" name="r2" /> Chasing daily spikes only</label></fieldset>
+          <fieldset><legend>3. Building a full roster maps to:</legend><label><input type="radio" name="r3" data-correct="true" required /> Portfolio diversification</label><label><input type="radio" name="r3" /> Going all-in on one name</label></fieldset>
+          <button class="button" type="submit">Submit Story Check</button>
+          <p class="reading-feedback"></p>
+        </form>
+      </section>
+
+      <section class="module-step hidden" data-step="3">
+        <h3>Scenario Page</h3>
+        <p>Your friend wants to put 100% into one viral stock after seeing clips online.</p>
+        <form class="scenario-form">
+          <label><input type="radio" name="s" data-correct="true" required /> Better move: build a balanced portfolio and review fundamentals</label>
+          <label><input type="radio" name="s" data-correct="false" /> Better move: full send because upside is exciting</label>
+          <button class="button" type="submit">Submit Scenario</button>
+          <p class="scenario-feedback"></p>
+        </form>
+      </section>
+
+      <section class="module-step hidden" data-step="4">
+        <h3>Final Quiz (Need 90%+)</h3>
+        <form class="module-quiz">
+          <fieldset><legend>1. Buying stock means:</legend><label><input type="radio" name="q1" data-correct="true" required /> Owning part of a business</label><label><input type="radio" name="q1" /> Lending at fixed interest</label></fieldset>
+          <fieldset><legend>2. Price vs value:</legend><label><input type="radio" name="q2" data-correct="true" required /> Price can move faster than value</label><label><input type="radio" name="q2" /> They are always identical</label></fieldset>
+          <fieldset><legend>3. Diversification helps:</legend><label><input type="radio" name="q3" data-correct="true" required /> Reduce one-company blowups</label><label><input type="radio" name="q3" /> Remove all uncertainty</label></fieldset>
+          <fieldset><legend>4. Dynasty mindset in investing is:</legend><label><input type="radio" name="q4" data-correct="true" required /> Multi-year business quality focus</label><label><input type="radio" name="q4" /> Daily hype focus</label></fieldset>
+          <button class="button" type="submit">Grade Final Quiz</button>
+          <p class="quiz-feedback"></p>
+        </form>
+      </section>
+
+      <section class="module-step hidden" data-step="5">
+        <h3>Completion Page</h3>
+        <p>All gates cleared. Mark completion, then move directly to the next required module.</p>
+        <div class="page-nav">
+          <button class="button complete-module" type="button">Mark Module Complete</button>
+          <a id="next-module-link" data-next-step-link class="button next-cta hidden" href="levels.html">Continue To Next Module</a><a data-simulator-link class="button button-light hidden" href="#">Practice In Simulator</a>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>Step flow: Story -> Story Check -> Scenario -> Quiz -> Complete.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
